@@ -1,0 +1,4 @@
+patient_id,first_name,last_name,email,phone,date_of_birth,account_balance,last_modified
+P001,John,Doe,john@example.com,9876543210,12/25/1999,"$1,250.50",2026-01-10
+P002,David,Smith,,9876543211,1998-05-20,500,2026-01-15
+P001,John,Updated,john.updated@example.com,9876543210,1999-12-25,1500,2026-02-15
